@@ -1,19 +1,18 @@
-# Links to resources that might be useful.
+= Links to resources that might be useful. =
 
-# Scala
+= Scala =
 
- - http://lamp.epfl.ch/~odersky/papers/ScalableComponent.pdf
- - http://lampwww.epfl.ch/~emir/written/MatchingObjectsWithPatterns-TR.pdf
+* http://lamp.epfl.ch/~odersky/papers/ScalableComponent.pdf
+* http://lampwww.epfl.ch/~emir/written/MatchingObjectsWithPatterns-TR.pdf
 
+= Parallel and Distributed Programming =
 
-# Parallel and Distributed Programming
+* Parallel programming in Scala with akka: https://github.com/yannart/ParallelPolynomialIntegral
 
- - Parallel programming in Scala with akka: https://github.com/yannart/ParallelPolynomialIntegral
+= XML Library =
 
-# XML Library
+* http://www.codecommit.com/blog/scala/working-with-scalas-xml-support
 
- - http://www.codecommit.com/blog/scala/working-with-scalas-xml-support
+= Parser Combinators =
 
-# Parser Combinators
-
- - http://www.codecommit.com/blog/scala/the-magic-behind-parser-combinators
+* http://www.codecommit.com/blog/scala/the-magic-behind-parser-combinators
